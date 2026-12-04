@@ -14,3 +14,4 @@ api/data/carbontrace.db
 api/data/uploads/
 api/data/*.db
 .secrets/
+.claude/
