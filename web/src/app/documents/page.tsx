@@ -4,7 +4,7 @@ import { UploadButton } from "@/components/upload-button";
 import { getDocument, getDocuments } from "@/lib/api";
 import { docStatus, docTypeLabel, nf, periodText, statusStyle } from "@/lib/format";
 
-export const metadata = { title: "Documents | CarbonTrace AI" };
+export const metadata = { title: "Documents | CarbonTrace" };
 
 export default async function Documents() {
   const docs = (await getDocuments()) ?? [];

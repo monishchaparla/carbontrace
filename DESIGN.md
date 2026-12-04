@@ -1,4 +1,4 @@
-# CarbonTrace AI: Design System
+# CarbonTrace: Design System
 
 Format follows the awesome-design-md convention so humans and coding agents build the same product.
 

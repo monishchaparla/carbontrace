@@ -16,7 +16,7 @@ const publicSans = Public_Sans({
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "CarbonTrace AI",
+  title: "CarbonTrace",
   description: "Turn bills and invoices into audit-ready Scope 1, 2 and 3 emissions.",
 };
 

@@ -1,4 +1,4 @@
-# CarbonTrace AI
+# CarbonTrace
 
 Audit-ready Scope 1, 2 and 3 carbon accounting from messy bills, invoices and manifests.
 
@@ -7,6 +7,9 @@ and calculates tCO2e with deterministic Python math, keeping a trace back to the
 source document.
 
 **Live demo:** https://carbontrace-three.vercel.app (API: https://carbontrace-api.vercel.app/health).
+
+**Demo video:** [docs/carbontrace-demo.mp4](docs/carbontrace-demo.mp4) (investor walkthrough, 23 MB).
+
 The demo is seeded with the 50 fictional benchmark documents. Uploading and marking documents
 reviewed need a passcode, so visitors can browse without spending the extraction quota.
 

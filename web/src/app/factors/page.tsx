@@ -1,4 +1,4 @@
-export const metadata = { title: "Emission factors | CarbonTrace AI" };
+export const metadata = { title: "Emission factors | CarbonTrace" };
 
 const sources = [
   { name: "US EPA", version: "v1.3.0", count: "1,016" },

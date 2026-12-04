@@ -3,7 +3,7 @@ import { IconCircleCheck } from "@tabler/icons-react";
 import { getDocuments } from "@/lib/api";
 import { docTypeLabel } from "@/lib/format";
 
-export const metadata = { title: "Review | CarbonTrace AI" };
+export const metadata = { title: "Review | CarbonTrace" };
 
 export default async function Review() {
   const docs = ((await getDocuments()) ?? []).filter((d) => d.status === "done" && d.needs_review);

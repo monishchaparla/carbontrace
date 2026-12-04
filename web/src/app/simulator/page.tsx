@@ -1,6 +1,6 @@
 import { IconAdjustmentsHorizontal } from "@tabler/icons-react";
 
-export const metadata = { title: "What-if simulator | CarbonTrace AI" };
+export const metadata = { title: "What-if simulator | CarbonTrace" };
 
 export default function Simulator() {
   return (
